@@ -6,16 +6,17 @@
     "slug": "webhost-prancer",
     "status": "up",
     "uptime": "99.53%",
-    "uptimeDay": "74.98%",
-    "uptimeWeek": "88.83%",
-    "uptimeMonth": "97.40%",
-    "uptimeYear": "97.71%",
+    "uptimeDay": "81.19%",
+    "uptimeWeek": "88.90%",
+    "uptimeMonth": "97.41%",
+    "uptimeYear": "97.70%",
     "time": 306,
     "timeDay": 242,
     "timeWeek": 284,
     "timeMonth": 288,
     "timeYear": 306,
     "dailyMinutesDown": {
+      "2026-04-11": 35,
       "2026-04-12": 86,
       "2026-04-13": 129,
       "2026-04-16": 65,
@@ -80,8 +81,7 @@
       "2026-12-15": 520,
       "2026-12-17": 140,
       "2026-12-16": 104,
-      "2026-12-18": 354,
-      "2026-12-19": 6
+      "2026-12-18": 354
     }
   }
 ]
