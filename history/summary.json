@@ -4,16 +4,16 @@
     "url": "$URL_BLITZEN",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "webhost-prancer",
-    "status": "down",
-    "uptime": "99.53%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "94.06%",
-    "uptimeMonth": "97.41%",
-    "uptimeYear": "97.71%",
+    "status": "up",
+    "uptime": "99.52%",
+    "uptimeDay": "82.83%",
+    "uptimeWeek": "93.63%",
+    "uptimeMonth": "96.85%",
+    "uptimeYear": "97.66%",
     "time": 307,
-    "timeDay": 357,
-    "timeWeek": 382,
-    "timeMonth": 310,
+    "timeDay": 352,
+    "timeWeek": 378,
+    "timeMonth": 311,
     "timeYear": 308,
     "dailyMinutesDown": {
       "2026-04-12": 86,
@@ -81,7 +81,8 @@
       "2026-12-17": 140,
       "2026-12-16": 104,
       "2026-12-18": 354,
-      "2026-12-23": 0
+      "2026-12-24": 100,
+      "2026-12-23": 148
     }
   }
 ]
